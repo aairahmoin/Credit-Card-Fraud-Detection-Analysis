@@ -72,16 +72,23 @@ See `Fraud Analysis Queries.sql` for the queries.
 An interactive dashboard was developed to present transaction distribution, fraud percentage, transaction amounts, and fraud trends.
 ![Power BI Dashboard](visualizations/Power%20BI%20Dashboard.png)
 ## Project Structure
-```text
 Credit Card Fraud Detection Analysis/
-├── visualizations/
-├── sql/
-│   └── Fraud Analysis Queries.sql
+│
+├── dataset/
 ├── models/
 ├── notebooks/
-├── dataset/
-└── powerbi/
-```
+│   └── Fraud_Detection_Analysis.ipynb
+├── sql/
+│   └── Fraud Analysis Queries.sql
+├── visualizations/
+│   ├── fraud_distribution.png
+│   ├── amount_distribution.png
+│   ├── confusion_matrix.png
+│   └── ...other charts
+│
+├── README.md
+├── requirements.txt
+└── .gitignore
 
 ## Future Improvements
 - Improve model evaluation using a separate validation set.
