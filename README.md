@@ -70,7 +70,7 @@ See `Fraud Analysis Queries.sql` for the queries.
 
 ## Power BI Dashboard
 An interactive dashboard was developed to present transaction distribution, fraud percentage, transaction amounts, and fraud trends.
-
+![Power BI Dashboard](visualizations/Power%20BI%20Dashboard.png)
 ## Project Structure
 ```text
 Credit Card Fraud Detection Analysis/
