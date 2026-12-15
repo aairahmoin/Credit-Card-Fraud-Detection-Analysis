@@ -83,7 +83,7 @@ Credit Card Fraud Detection Analysis/
 │   └── README.md
 │
 ├── notebooks/
-│   └── Fraud_Detection_Analysis.ipynb
+│   └── Fraud Detection Analysis.ipynb
 │
 ├── sql/
 │   └── Fraud Analysis Queries.sql
