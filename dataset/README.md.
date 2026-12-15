@@ -1,0 +1,20 @@
+# Dataset
+
+This project uses the **Credit Card Fraud Detection Dataset** from Kaggle.
+
+**Dataset Source:** [Credit Card Fraud Detection – Kaggle](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
+
+### Dataset Details
+
+- Original Dataset: 284,807 transactions
+- Cleaned Dataset: 283,726 transactions
+- Features: 30 input features and 1 target column (`Class`)
+- Target Classes:
+  - 0 – Legitimate Transactions
+  - 1 – Fraudulent Transactions
+
+### Data Cleaning
+
+Duplicate records were removed from the original dataset. The cleaned dataset contains no missing values or duplicate records.
+
+**Note:** The CSV files are stored locally and are not uploaded to this repository due to their large file size.
