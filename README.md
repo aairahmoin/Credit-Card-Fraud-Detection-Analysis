@@ -77,10 +77,10 @@ An interactive dashboard was developed to present transaction distribution, frau
 Credit Card Fraud Detection Analysis/
 │
 ├── dataset/
-│   └── creditcard_cleaned.csv (not uploaded)
+│   └── README.md
 │
 ├── models/
-│   └── Trained ML models (stored locally)
+│   └── README.md
 │
 ├── notebooks/
 │   └── Fraud_Detection_Analysis.ipynb
